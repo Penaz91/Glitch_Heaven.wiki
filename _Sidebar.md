@@ -1,1 +1,2 @@
 - [Home](https://github.com/penaz91/Glitch_Heaven/wiki/home)
+- [Map Making] (https://github.com/penaz91/Glitch_Heaven/wiki/MapMaking)
