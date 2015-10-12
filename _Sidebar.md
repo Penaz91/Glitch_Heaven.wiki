@@ -9,6 +9,7 @@
     - [Deadly] (https://github.com/penaz91/Glitch_Heaven/wiki/DeadlyTrigger)
     - [Bouncy] (https://github.com/penaz91/Glitch_Heaven/wiki/BouncyTrigger)
     - [Player] (https://github.com/penaz91/Glitch_Heaven/wiki/PlayerTrigger)
+    - [Help] (https://github.com/penaz91/Glitch_Heaven/wiki/HelpTrigger)
   - [Glitches] (https://github.com/penaz91/Glitch_Heaven/wiki/Glitches)
     - [Wall Climb Glitch] (https://github.com/penaz91/Glitch_Heaven/wiki/WallClimbGlitch)
     - [High Jump Glitch] (https://github.com/penaz91/Glitch_Heaven/wiki/HighJumpGlitch)
