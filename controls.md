@@ -21,5 +21,5 @@ So far, the only supported input method is keyboard, with statically assigned ke
 - **5:** Toggle Gravity Glitch
 - **6:** Toggle Hovering Glitch
 - **7:** Toggle Sticky Ceiling glitch
-- **8:** Toggle Inverted Gravity (Doesn't work as it has to be enable before the map is loaded)
+- **8:** Toggle Inverted Gravity Glitch
 - **9:** Toggle Permanent Bodies Glitch
