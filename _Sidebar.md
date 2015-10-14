@@ -1,4 +1,5 @@
 - [Home](https://github.com/penaz91/Glitch_Heaven/wiki/home)
+- [Controls] (https://github.com/penaz91/Glitch_Heaven/wiki/controls)
 - [Map Making] (https://github.com/penaz91/Glitch_Heaven/wiki/MapMaking)
   - [Tools] (https://github.com/penaz91/Glitch_Heaven/wiki/MapMakingTools)
   - [Layers]  (https://github.com/penaz91/Glitch_Heaven/wiki/MapMakingLayers)
