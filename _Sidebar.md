@@ -1,5 +1,6 @@
 - [Home](https://github.com/penaz91/Glitch_Heaven/wiki/home)
 - [Controls] (https://github.com/penaz91/Glitch_Heaven/wiki/controls)
+- [Future Features Disclaimer] (https://github.com/penaz91/Glitch_Heaven/wiki/future)
 - [Map Making] (https://github.com/penaz91/Glitch_Heaven/wiki/MapMaking)
   - [Tools] (https://github.com/penaz91/Glitch_Heaven/wiki/MapMakingTools)
   - [Layers]  (https://github.com/penaz91/Glitch_Heaven/wiki/MapMakingLayers)
