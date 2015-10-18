@@ -1,0 +1,27 @@
+### The Map Configuration File
+
+This file has the same name of the map used, and tells the Game the parameters of the level.
+
+##### Composition
+
+[Level_Info]
+Name=Test Level
+[Level_Components]
+background = Test/Back1.png
+middle_back1 = Test/Back3.png
+middle_back2 = Test/Back2.png
+overlay = Test/Over1.png
+[Glitches]
+wallClimb = True
+multiJump = False
+highJump = False
+featherFalling = False
+gravity = False
+hover = False
+stickyCeil = False
+invertedGravity = False
+permBodies = False
+SolidHelp = False
+clipOnCommand = False
+vwrapping = False
+hwrapping = False
