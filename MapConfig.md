@@ -4,6 +4,7 @@ This file has the same name of the map used, and tells the Game the parameters o
 
 ##### Composition
 
+```
 [Level_Info]
 Name=Test Level
 [Level_Components]
@@ -25,3 +26,4 @@ SolidHelp = False
 clipOnCommand = False
 vwrapping = False
 hwrapping = False
+```
