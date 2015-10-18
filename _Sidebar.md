@@ -12,7 +12,7 @@
             - [Bouncy] (https://github.com/penaz91/Glitch_Heaven/wiki/BouncyTrigger)
             - [Player] (https://github.com/penaz91/Glitch_Heaven/wiki/PlayerTrigger)
             - [Help] (https://github.com/penaz91/Glitch_Heaven/wiki/HelpTrigger)
-    - [The Map Configuration File] (hhttps://github.com/penaz91/Glitch_Heaven/wiki/MapConfig)
+    - [The Map Configuration File] (https://github.com/penaz91/Glitch_Heaven/wiki/MapConfig)
   - [Glitches] (https://github.com/penaz91/Glitch_Heaven/wiki/Glitches)
     - [Wall Climb Glitch] (https://github.com/penaz91/Glitch_Heaven/wiki/WallClimbGlitch)
     - [High Jump Glitch] (https://github.com/penaz91/Glitch_Heaven/wiki/HighJumpGlitch)
