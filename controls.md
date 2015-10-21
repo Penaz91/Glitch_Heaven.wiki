@@ -8,7 +8,7 @@ So far, the only supported input method is keyboard, with statically assigned ke
 - **Left Arrow:** Move left
 - **Right Arrow:** Move Right
 - **Up Arrow:** Jump
-- **Down Arrow:** Unused
+- **Down Arrow:** Clip (If the glitch is active)
 - **Z key:** Run
 
 #### Debug Keys
@@ -23,3 +23,7 @@ So far, the only supported input method is keyboard, with statically assigned ke
 - **7:** Toggle Sticky Ceiling glitch
 - **8:** Toggle Inverted Gravity Glitch
 - **9:** Toggle Permanent Bodies Glitch
+- **q:** Toggle Solid Help Glitch
+- **w:** Toggle Clip-on-command glitch (Use down arrow to clip)
+- **e:** Toggle Horizontal Wrapping Glitch
+- **r:** Toggle Vertical Wrapping Glitch
